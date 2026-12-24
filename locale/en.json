@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session manager",
+    "description": "Browse DeepSeek Harness conversations by archived state, search or invert the current results, select sessions in bulk, archive or unarchive them, and permanently delete inactive session logs from a dedicated sidebar panel."
+  }
+}
